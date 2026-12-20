@@ -1,6 +1,6 @@
-# VELOCE Motors — 3D Concept Car Website
+# VELOCE Motors — Concept Car Website
 
-Premium fictional/demo car company website with real-time Three.js 3D car hero (drag to orbit, mouse parallax), GSAP motion graphics, scroll animations, models showcase, performance/electric sections, interactive colour configurator (updates CSS car + 3D paint), and front-end-only test drive form.
+Premium fictional/demo car company website: white "ARRIVE LIKE YOU MEAN IT" landing page with static SUV artwork, models showcase, performance/electric sections, interactive colour configurator, and front-end-only test drive form. Normal fast static website — no 3D/WebGL.
 
 Concept/demo only: no real dealership, prices, or production specifications.
 
